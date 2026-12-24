@@ -1,10 +1,10 @@
 apply_requirements:
-  apply_on_approval: true
   checks:
-    approved:
-      count: 1
-      enabled: true
+  - require_ready_for_review_pr: false
+    tag_query: ''
 automerge:
   enabled: true
 engine:
   name: tofu
+when_modified:
+  autoplan_draft_pr: true
