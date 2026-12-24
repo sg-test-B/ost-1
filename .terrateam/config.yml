@@ -1,12 +1,10 @@
 apply_requirements:
+  apply_on_approval: true
   checks:
-  - approved:
-      all_of:
-      - user:terrateam-test-user02
-      any_of:
-      - user:terrateam-test-user01
-      any_of_count: 2
+    approved:
+      count: 1
       enabled: true
-    tag_query: ''
+automerge:
+  enabled: true
 engine:
   name: tofu
