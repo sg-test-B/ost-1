@@ -1,11 +1,5 @@
-dirs:
-  .:
-    when_modified:
-      file_patterns:
-      - subdir/**/*.tf
-      - ./*.tf
-  subdir/**:
-    when_modified:
-      file_patterns: []
+cost_estimation:
+  enabled: false
+
 engine:
   name: tofu
