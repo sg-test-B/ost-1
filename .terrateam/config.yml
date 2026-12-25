@@ -1,8 +1,13 @@
 access_control:
   enabled: true
+  plan_require_all_dirspace_access: true
   policies:
-  - apply:
-    - repo:read
+  - plan: []
+    tag_query: dir:tf2
+  - plan:
+    - '*'
     tag_query: ''
 engine:
   name: tofu
+when_modified:
+  autoplan: false
