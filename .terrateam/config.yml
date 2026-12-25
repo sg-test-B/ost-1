@@ -1,5 +1,5 @@
 dirs:
-  marker_terrateam_after_whitespace:
+  marker_terrateam_fallback:
     when_modified:
       autoplan: false
 engine:
