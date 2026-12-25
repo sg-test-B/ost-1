@@ -1,7 +1,10 @@
+indexer:
+  enabled: true
+
 access_control:
   enabled: true
+  ci_config_update: ['user:terrateam-test-user01']
   policies:
   - tag_query: ''
     plan: ['*']
-    apply: []
-    superapproval: ['user:terrateam-test-user01']
+    apply: ['*']
