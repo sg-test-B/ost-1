@@ -69,7 +69,7 @@
            find . -name terraform.tfstate -not -path './.git/*'
        - name: Run Terrateam Action
          id: terrateam
-         uses: terrateamio/action@v1
+         uses: terrateamio/action@45a1bac713e1fb72eab39ab3840d393a17890767
          with:
            work-token: '${{ github.event.inputs.work-token }}'
            api-base-url: '${{ github.event.inputs.api-base-url }}'

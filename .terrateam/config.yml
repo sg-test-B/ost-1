@@ -16,3 +16,15 @@ dirs:
   svc:
     when_modified:
       depends_on: "db.host in outputs:db"
+cost_estimation:
+  enabled: false
+hooks:
+  all:
+    pre:
+      - type: env
+        method: source
+        cmd: ['env.sh']
+        sensitive: true
+      - type: run
+        cmd: ['bash', 'declare.sh']
+        capture_output: true
